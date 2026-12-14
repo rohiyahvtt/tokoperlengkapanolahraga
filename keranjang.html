@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keranjang | Winter Shop</title>
+  <link rel="icon" href="img/logo sport.jpeg" type="image/png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="halaman.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="logo">
+      <a href="index.html"><img src="img/logo sport.jpeg" alt="Winter Shop" class="logo-img"></a>
+    </div>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="produk.html">Shop</a></li>
+        <li><a href="index.html#About">About Us</a></li>
+        <li><a href="kontak.html">Contact Us</a></li>
+      </ul>
+      <div class="cart-search">
+        <a href="keranjang.html" class="cart-icon" aria-label="Keranjang"><img
+            src="img/pngtree-shopping-cart-convenient-icon-image_1287807-removebg-preview.png" alt="Keranjang"><span
+            class="ws-badge" id="cartBadge">0</span></a>
+        <input type="text" class="search-bar" placeholder="Search...">
+      </div>
+    </nav>
+    <div class="menu-toggle" id="menuToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <main class="ws-main">
+    <h1 class="ws-title">Keranjang Belanja</h1>
+    <div class="ws-two">
+      <section aria-labelledby="judulItem">
+        <h2 id="judulItem" class="ws-h2">Item di keranjang</h2>
+        <div id="isiKeranjang"></div>
+        <p><button type="button" id="kosongkan" class="ws-btn ws-btn-outline">Kosongkan keranjang</button></p>
+      </section>
+
+      <aside class="ws-box" aria-labelledby="judulCheckout">
+        <h2 id="judulCheckout" class="ws-h2">Checkout</h2>
+        <p class="ws-total">Total: <strong id="totalHarga">Rp 0</strong></p>
+        <form id="formCheckout" novalidate>
+          <label for="coNama">Nama lengkap</label>
+          <input type="text" id="coNama" placeholder="Nama penerima">
+          <span class="ws-error" id="errCoNama"></span>
+
+          <label for="coTelp">Nomor HP</label>
+          <input type="tel" id="coTelp" placeholder="08xxxxxxxxxx">
+          <span class="ws-error" id="errCoTelp"></span>
+
+          <label for="coAlamat">Alamat pengiriman</label>
+          <textarea id="coAlamat" rows="3" placeholder="Jalan, kota, kode pos"></textarea>
+          <span class="ws-error" id="errCoAlamat"></span>
+
+          <label for="coBayar">Metode pembayaran</label>
+          <select id="coBayar">
+            <option value="">-- Pilih --</option>
+            <option value="Transfer Bank">Transfer Bank</option>
+            <option value="COD">Bayar di Tempat (COD)</option>
+            <option value="E-Wallet">E-Wallet</option>
+          </select>
+          <span class="ws-error" id="errCoBayar"></span>
+
+          <button type="submit" class="ws-btn ws-btn-full">Pesan Sekarang</button>
+        </form>
+        <p id="pesanSukses" class="ws-success" hidden></p>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <img src="img/logo sport.jpeg" alt="Logo" class="footer-logo">
+    <h2>Tetap Terhubung dengan Kami</h2>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="produk.html">Shop</a>
+      <a href="keranjang.html">Keranjang</a>
+      <a href="kontak.html">Contact</a>
+    </div>
+    <div class="footer-info">
+      <div>
+        <h3>Contact Info</h3>
+        <p>Phone: +62 812-3456-7890</p>
+        <p>Email: halo@wintershop.id</p>
+        <p>Address: Jl. Olahraga No. 123, Indonesia</p>
+      </div>
+      <div>
+        <h3>Opening Hours</h3>
+        <p>Senin-Jumat: 09.00 - 18.00</p>
+        <p>Sabtu: 10.00 - 14.00</p>
+        <p>Minggu: Tutup</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2026 Winter Shop. Hak Cipta Dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

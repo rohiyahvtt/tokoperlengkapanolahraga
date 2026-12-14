@@ -1,0 +1,74 @@
+/* halaman.css - gaya tambahan untuk produk.html, keranjang.html, kontak.html
+   Semua class diawali "ws-" agar tidak bentrok dengan Bootstrap / style.css lama */
+:root{--ws-hijau:#2e6a47;--ws-hijau-tua:#1f4b32;--ws-oranye:#f2bc77;--ws-garis:#d9d2b4;--ws-merah:#b3261e}
+
+.cart-icon{position:relative}
+.ws-badge{position:absolute;top:-8px;right:8px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;
+  background:var(--ws-hijau);color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center}
+.ws-badge.pop{animation:wsPop .3s}
+@keyframes wsPop{50%{transform:scale(1.5)}}
+
+.ws-main{padding:110px 5% 50px;max-width:1200px;margin:0 auto;min-height:75vh}
+.ws-title{color:var(--ws-hijau);font-size:2.2rem;font-weight:700;margin-bottom:.4rem}
+.ws-h2{color:var(--ws-hijau);font-size:1.4rem;font-weight:700;margin:.5rem 0 .8rem}
+.ws-sub{color:#5d6b63;margin-bottom:1.4rem}
+.ws-info{color:#5d6b63;margin-bottom:1rem}
+.ws-empty{text-align:center;padding:2rem;color:#5d6b63}
+
+/* form */
+.ws-main label{display:block;font-weight:600;margin:.8rem 0 .25rem;color:#1d2a23}
+.ws-main input,.ws-main select,.ws-main textarea{width:100%;padding:.6rem .75rem;border:1.5px solid var(--ws-hijau);
+  border-radius:6px;font:inherit;background:#fff;outline:none}
+.ws-main input.invalid,.ws-main select.invalid,.ws-main textarea.invalid{border-color:var(--ws-merah)}
+.ws-error{display:block;color:var(--ws-merah);font-size:.88rem;min-height:1.1rem}
+.ws-success{margin-top:1rem;padding:.8rem 1rem;background:#e8f1ec;border-left:4px solid var(--ws-hijau);border-radius:4px}
+.ws-toolbar{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1rem;margin-bottom:1rem}
+.ws-toolbar label{margin-top:0}
+
+/* tombol */
+.ws-btn{display:inline-block;padding:.6rem 1.3rem;border-radius:6px;border:2px solid var(--ws-hijau);
+  background:var(--ws-hijau);color:#fff;font:inherit;font-weight:600;cursor:pointer;transition:.2s}
+.ws-btn:hover{background:var(--ws-hijau-tua);border-color:var(--ws-hijau-tua)}
+.ws-btn-outline{background:transparent;color:var(--ws-hijau)}
+.ws-btn-outline:hover{background:var(--ws-hijau);color:#fff}
+.ws-btn-full{width:100%;margin-top:1rem}
+
+/* kartu produk */
+.ws-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.4rem}
+.ws-card{background:#fff;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;position:relative;
+  box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.ws-card img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;padding:.6rem;border-bottom:1px solid var(--ws-garis)}
+.ws-card-body{padding:1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.ws-card h3{font-size:1.1rem;color:var(--ws-hijau);font-weight:700}
+.ws-kategori{font-size:.85rem;color:#5d6b63}
+.ws-harga{font-weight:700;color:var(--ws-hijau);font-size:1.1rem}
+.ws-harga del{color:#888;font-weight:400;font-size:.9rem;margin-left:.4rem}
+.ws-diskon{position:absolute;top:10px;left:10px;background:var(--ws-merah);color:#fff;font-size:.8rem;
+  font-weight:700;padding:.15rem .55rem;border-radius:4px}
+.ws-card .ws-btn{margin-top:auto}
+
+/* keranjang & kontak */
+.ws-two{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem}
+.ws-box{background:#fff;padding:1.3rem;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,.1);align-self:start}
+.ws-total{font-size:1.2rem;padding:.7rem 1rem;background:#fdf5d4;border-radius:8px}
+.ws-item{display:grid;grid-template-columns:80px 1fr auto;gap:1rem;align-items:center;padding:.9rem 0;
+  border-bottom:1px solid var(--ws-garis)}
+.ws-item img{width:80px;height:80px;object-fit:contain;background:#fff;border:1px solid var(--ws-garis);border-radius:8px;padding:4px}
+.ws-item h3{font-size:1.05rem;color:var(--ws-hijau)}
+.ws-qty{display:inline-flex;align-items:center;gap:.6rem;margin:.3rem 0}
+.ws-qty button{width:30px;height:30px;border:1.5px solid var(--ws-hijau);background:#fff;border-radius:6px;font-size:1.1rem;cursor:pointer}
+.ws-hapus{background:none;border:0;color:var(--ws-merah);cursor:pointer;text-decoration:underline;display:block}
+.ws-subtotal{font-weight:700;text-align:right}
+.ws-riwayat{list-style:none;margin:.5rem 0 1rem;display:grid;gap:.6rem}
+.ws-riwayat li{padding:.6rem .8rem;background:#fdf5d4;border-radius:6px;font-size:.92rem}
+address p{margin-bottom:.8rem}
+
+@media (max-width:768px){
+  .ws-toolbar,.ws-two{grid-template-columns:1fr}
+  .ws-main{padding-top:100px}
+}
+@media (max-width:480px){
+  .ws-item{grid-template-columns:64px 1fr}
+  .ws-item img{width:64px;height:64px}
+  .ws-subtotal{grid-column:2;text-align:left}
+}
